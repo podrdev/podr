@@ -11,6 +11,8 @@ or any other command-line agent in it, and shows the result as a diff you can co
 line by line. Your comments go back to the agent as the next prompt.
 
 Website: https://podr.dev
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/eadafd4f-6e94-49c4-9947-1e168dd5ea06" />
+
 
 ## Install
 
