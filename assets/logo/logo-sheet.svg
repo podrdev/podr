@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#08090A"/>
+
+  <!-- Large wordmark -->
+  <svg x="96" y="88" width="128" height="128" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="252" y="178" font-family="Geist" font-weight="500" font-size="92" fill="#F7F8F8" letter-spacing="-0.04em">podr</text>
+  <text x="256" y="218" font-family="Geist" font-weight="400" font-size="18" fill="#8A8F98" letter-spacing="0.04em">APP ICON AND WORDMARK</text>
+
+  <!-- 512 icon -->
+  <svg x="96" y="300" width="512" height="512" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="96" y="840" font-family="Geist" font-weight="500" font-size="16" fill="#8A8F98" letter-spacing="0.06em">512 PX</text>
+
+  <!-- 64 icon -->
+  <svg x="656" y="300" width="64" height="64" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="656" y="392" font-family="Geist" font-weight="500" font-size="16" fill="#8A8F98" letter-spacing="0.06em">64 PX</text>
+
+  <!-- 16 icon, nearest-neighbor feel is fine at exact pixels; show it in a faint frame so it's visible -->
+  <rect x="656" y="436" width="48" height="48" rx="6" fill="none" stroke="#F7F8F8" stroke-opacity="0.1"/>
+  <svg x="672" y="452" width="16" height="16" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="656" y="512" font-family="Geist" font-weight="500" font-size="16" fill="#8A8F98" letter-spacing="0.06em">16 PX</text>
+
+  <!-- On white -->
+  <rect x="656" y="560" width="280" height="280" rx="16" fill="#FFFFFF"/>
+  <svg x="696" y="600" width="200" height="200" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="656" y="868" font-family="Geist" font-weight="500" font-size="16" fill="#8A8F98" letter-spacing="0.06em">ON WHITE</text>
+</svg>

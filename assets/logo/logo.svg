@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="496.15999999999997" height="224" viewBox="0 0 496.15999999999997 224">
+  <rect width="496.15999999999997" height="224" fill="#08090A"/>
+  <svg x="48" y="48" width="128" height="128" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0A0B0D"/>
+  <g fill="none" stroke="#F7F8F8" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <rect x="7.6" y="8.4" width="16.8" height="15.2" rx="3.4"/>
+    <path d="M16 8.4v15.2"/>
+  </g></svg>
+  <text x="212" y="140.16" font-family="Geist" font-weight="500" font-size="92" fill="#F7F8F8" letter-spacing="-0.04em">podr</text>
+</svg>

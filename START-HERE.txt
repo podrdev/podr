@@ -1,0 +1,46 @@
+podr: what's in this zip
+========================
+
+This is the GitHub repository, ready to upload. README.md and build.cmd
+are at the top. Keep the assets/ folder — the README and the website
+load images from there.
+
+  assets/logo/     app icon, wordmarks, logo sheet
+  assets/shots/    social card (1200×630)
+  website/         the podr.dev site, including install and uninstall
+  grok-prompt/     design prompts
+
+
+Upload to GitHub (github.com/podrdev/podr)
+------------------------------------------
+The easiest way to keep the assets/ folder is to use git:
+
+  git init
+  git add .
+  git commit -m "podr 0.2.0"
+  git remote add origin https://github.com/podrdev/podr.git
+  git branch -M main
+  git push -u origin main
+
+If you already created the repo in the browser, that last push will
+fill it. GitHub's web "upload files" page often drops folders, which
+is why images failed to load last time.
+
+
+Upload the website to podr.dev
+------------------------------
+Upload everything inside website/ to your host (Vercel or similar),
+including the assets/ folder and the extensionless install / uninstall
+files. Then anyone can install podr with:
+
+  irm https://podr.dev/install | iex
+
+or from cmd.exe:
+
+  powershell -c "irm https://podr.dev/install | iex"
+
+
+Try the app now
+---------------
+Double-click build.cmd, then dist\podrw.exe.
+You need Git for Windows:   winget install Git.Git
